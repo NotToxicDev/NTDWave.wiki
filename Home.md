@@ -24,6 +24,16 @@ Just Survive.
 
 # Modding
 
-To mod the game, download the source code and in "Game.java" there is a few lines that say `java public static String v = GameMeta.ConstructGameMeta(1, 0, "dev", 10); public static String m = ""; // Construct mod // GameMeta.ConstructModMeta("modName", 1, 0, "dev", 1);`
-replace that with `java public static String v = GameMeta.ConstructGameMeta(1, 0, "dev", 10); public static String m = GameMeta.ConstructModMeta("modName", 1, 0, "dev", 1);`
+To mod the game, download the source code and in "Game.java" there is a few lines that say 
+```java 
+public static String v = GameMeta.ConstructGameMeta(1, 0, "dev", 10); 
+public static String m = ""; 
+// Construct mod 
+// GameMeta.ConstructModMeta("modName", 1, 0, "dev", 1);
+```
+replace that with 
+```java 
+public static String v = GameMeta.ConstructGameMeta(1, 0, "dev", 10); 
+public static String m = GameMeta.ConstructModMeta("modName", 1, 0, "dev", 1);
+```
 to init your mod. (this is only so the mod name will show in places that it should)
