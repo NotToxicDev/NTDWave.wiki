@@ -11,8 +11,8 @@ Just Survive.
 
 **Reqires JRE 17.**
 
-1. Download the .jar file from github
-2. Open the file<br><br><br>
+1. Download the .jar file from github releases page
+   <br><br><br>
 
 ## Dev build (uncompiled): <br>
 
@@ -30,14 +30,13 @@ To mod the game, download the source code and in "Game.java" there is a few line
 public static String v = GameMeta.ConstructGameMeta(1, 0, "dev", 10);
 public static String m = "";
 // Construct mod
-// GameMeta.ConstructModMeta("modName", 1, 0, "dev", 1);
+// m = GameMeta.ConstructModMeta("modName", 1, 0, "dev", 1);
 ```
 
-replace that with
+uncomment this line
 
 ```java
-public static String v = GameMeta.ConstructGameMeta(1, 0, "dev", 10);
-public static String m = GameMeta.ConstructModMeta("modName", 1, 0, "dev", 1);
+// m = GameMeta.ConstructModMeta("modName", 1, 0, "dev", 1);
 ```
 
 to init your mod. (this is only so the mod name will show in places that it should)
