@@ -1,0 +1,8 @@
+- [Homepage](https://github.com/NotToxicDev/NTDWave/wiki)<br>
+  - [Installing](https://github.com/NotToxicDev/NTDWave/wiki#installing)
+- [Enemies](https://github.com/NotToxicDev/NTDWave/wiki/Enemies)
+  - [Normal Enemies](https://github.com/NotToxicDev/NTDWave/wiki/Enemies#normal-enemies)
+  - [Boss Enemies](https://github.com/NotToxicDev/NTDWave/wiki/Enemies#boss-enemies)
+- [Versions](https://github.com/NotToxicDev/NTDWave/wiki/Versions)
+  - [Full releases](https://github.com/NotToxicDev/NTDWave/wiki/Versions#full-builds)
+  - [Betas](https://github.com/NotToxicDev/NTDWave/wiki/Versions#betas)
