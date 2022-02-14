@@ -56,6 +56,6 @@ Internal name: "`EnemyBoss_LV10`"<br>
 ID: "`EnemyBoss`"<br>
 GroupID: "`Enemy`"
 
-## Behaviour
+### Behaviour
 
 Plays a small starting animation then proceeds to bounce left to right as it's speed increases and it shoots bullets. After a certain time it goes in to rage mode, where the bullet fire rate drastically increases.
