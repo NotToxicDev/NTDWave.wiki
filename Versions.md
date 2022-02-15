@@ -1,10 +1,10 @@
 # Full builds
 
-- [v1.0](https://github.com/NotToxicDev/NTDWave/wiki/Versions#v10 "Go to v1.0")
+- [v1.0](#v1.0 "Go to v1.0")
 
 # Betas
 
-- [v1.0-beta.1](https://github.com/NotToxicDev/NTDWave/wiki/Versions#v10-beta1 "Go to v1.0-beta.1")
+- [v1.0-beta.1](#v1.0-beta.1 "Go to v1.0-beta.1")
 
 ## v1.0-beta.1
 
