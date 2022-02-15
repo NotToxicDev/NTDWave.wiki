@@ -4,7 +4,7 @@
 
 # Betas
 
-- [v1.0-beta.1](#v10-beta.1 "Go to v1.0-beta.1")
+- [v1.0-beta.1](#v10-beta1 "Go to v1.0-beta.1")
 
 ## v1.0-beta.1
 
