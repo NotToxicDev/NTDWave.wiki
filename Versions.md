@@ -1,10 +1,10 @@
 # Full builds
 
-- [v1.0](#v1.0 "Go to v1.0")
+- [v1.0](#v10 "Go to v1.0")
 
 # Betas
 
-- [v1.0-beta.1](#v1.0-beta.1 "Go to v1.0-beta.1")
+- [v1.0-beta.1](#v10-beta.1 "Go to v1.0-beta.1")
 
 ## v1.0-beta.1
 
